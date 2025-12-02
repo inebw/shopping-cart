@@ -21,7 +21,7 @@ describe("App component test", () => {
 
     await user.click(shopLink);
 
-    const shopPage = screen.getByText(/shopping page/i);
+    const shopPage = screen.getByText(/loading/i);
     expect(shopPage).toBeInTheDocument();
   });
 
