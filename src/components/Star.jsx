@@ -8,7 +8,7 @@ export default function Star({rating}) {
 
     const fullStars = []
 
-    for(let i = 0; i < totalFullStars; i += 1) fullStars.push(<FullStar className={classes.star}/>)
+    for(let i = 0; i < totalFullStars; i += 1) fullStars.push(<FullStar key={i} className={classes.star}/>)
 
     return (
         <div className={classes.starBox}>

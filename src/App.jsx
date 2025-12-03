@@ -3,9 +3,10 @@ import { Outlet, useNavigate } from "react-router";
 import { useState } from "react";
 import CartIcon from "./components/CartIcon/CartIcon";
 import HomeIcon from "./components/HomeIcon/HomeIcon";
+import useLocalStorage from "./useLocalStorage";
 
 function App() {
-  const [cartContains, setCartContains] = useState({
+  const [cartContains, setCartContains] = useLocalStorage('local-cart-items', {
     1: 0,
     2: 0,
     3: 0,
