@@ -1,0 +1,12 @@
+function HalfStar({className}) {
+  return (
+    <svg className={className} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >
+      <path
+        fill="#e9c46a"
+        d="M12 2L9.19 8.62 2 9.24l5.45 4.73L5.82 21 12 17.27V2z"
+      />
+    </svg>
+  )
+}
+
+export default HalfStar

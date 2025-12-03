@@ -1,0 +1,47 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  background-color: #faf9f9;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+  border-radius: 8px;
+  padding: 10px;
+  transition: scale 0.1s ease-in-out 0.01s;
+}
+
+.title {
+  text-align: center;
+  font-size: 1.7rem;
+  width: 100%;
+  background-color: #fdfffc;
+  border-radius: 8px;
+  padding: 5px 15px 5px 15px;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+}
+
+.description {
+  max-width: 720px;
+  background-color: #fdfffc;
+  letter-spacing: 1px;
+  font-weight: 400;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+}
+
+
+.shopButton {
+  cursor: pointer;
+  background-color: #e9c46a;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 5px 15px 5px 15px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+  transition: transform 0.1s ease-in-out 0.02s;
+}
+
+.shopButton:hover {
+  transform: scale(1.05);
+}

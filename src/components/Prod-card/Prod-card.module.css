@@ -1,3 +1,113 @@
+.card {
+  background-color: #faf9f9;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+  border-radius: 8px;
+  padding: 10px;
+  transition: scale 0.1s ease-in-out 0.01s;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card:hover {
+  scale: 1.05;
+}
+
+.prodInfo {
+  cursor: pointer;
+  display: grid;
+  gap: 15px;
+}
 .img {
-    max-width: 200px;
+  max-width: 200px;
+  max-height: 200px;
+}
+
+.yellowButton {
+  background-color: #e9c46a;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 5px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+}
+
+.addToCart {
+  composes: yellowButton;
+  display: flex;
+  width: 100%;
+  padding: 5px;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.1s ease-in-out 0.03s;
+}
+
+.addToCart:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
+.cart {
+  composes: yellowButton;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartButton {
+  font-size: 1.1rem;
+  font-weight: bolder;
+  cursor: pointer;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+  border-radius: 50%;
+  width: 25px;
+  transition: transform 0.1s ease-in-out 0.01s;
+}
+
+.cartButton:hover {
+  transform: scale(1.2);
+}
+
+.imgContainer {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background-color: #fdfffc;
+  border-radius: 8px;
+  padding: 5px;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+}
+
+.priceContainer {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 1.2rem;
+  background-color: #81b29a;
+  border-radius: 8px;
+  padding: 8px;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+}
+
+@media (max-width: 600px) {
+  .cartButton:hover {
+    transform: scale(1);
+  }
+  .addToCart:hover {
+    transform: scale(1);
+    cursor: pointer;
+  }
+
+  .card:hover {
+    scale: 1;
+  }
 }

@@ -1,0 +1,60 @@
+.title {
+  background-color: #faf9f9;
+  box-shadow: 0px 0px 1px #46494c, 2px 2px 2px #46494c;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.container {
+  display: grid;
+  gap: 15px;
+}
+
+.total {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+  background-color: #faf9f9;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+  border-radius: 8px;
+  padding: 15px;
+  transition: scale 0.1s ease-in-out 0.01s;
+}
+
+.h3Title {
+  font-weight: bold;
+  font-size: 1.2rem;
+  background-color: #81b29a;
+  border-radius: 8px;
+  padding: 8px;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+}
+
+.shopButton {
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  background-color: #e9c46a;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 5px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 1px #46494c, 1px 1px 2px #46494c;
+  transition: transform 0.1s ease-in-out 0.02s;
+}
+
+.checkOut {
+    font-size: 1.5rem;
+    padding: 5px 15px 5px 15px;
+    composes: shopButton;
+}
+
+.emptyCart {
+    composes: total;
+    flex-direction: column;
+}
+
+.shopButton:hover {
+  transform: scale(1.05);
+}

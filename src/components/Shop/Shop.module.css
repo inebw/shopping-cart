@@ -1,4 +1,18 @@
+.shop {
+    display: grid;
+    gap: 15px
+}
+
 .products {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
 }
+
+.title {
+  background-color: #faf9f9;
+  box-shadow: 0px 0px 1px #46494c, 2px 2px 2px #46494c;
+  border-radius: 8px;
+  padding: 10px;
+}
+

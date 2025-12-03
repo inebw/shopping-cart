@@ -1,9 +1,8 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect, vi } from "vitest";
 import { screen, render } from "@testing-library/react";
-import { MemoryRouter, createMemoryRouter, RouterProvider } from "react-router";
+import { createMemoryRouter, RouterProvider } from "react-router";
 import userEvent from "@testing-library/user-event";
 import routes from "../src/routes";
-import App from "../src/App";
 
 describe("App component test", () => {
   it("Homepage is displayed", () => {
@@ -17,7 +16,7 @@ describe("App component test", () => {
     const user = userEvent.setup();
     const router = createMemoryRouter(routes);
     render(<RouterProvider router={router}></RouterProvider>);
-    const shopLink = screen.getByRole("link", { name: /browse/i });
+    const shopLink = screen.getByTitle(/Browse All Products/);
 
     await user.click(shopLink);
 
@@ -29,11 +28,11 @@ describe("App component test", () => {
     const user = userEvent.setup();
     const router = createMemoryRouter(routes);
     render(<RouterProvider router={router}></RouterProvider>);
-    const shopLink = screen.getByRole("link", { name: /cart/i });
+    const cartLink = screen.getByTitle(/Items in Cart/);
 
-    await user.click(shopLink);
+    await user.click(cartLink);
 
-    const shopPage = screen.getByText(/items in your cart/i);
-    expect(shopPage).toBeInTheDocument();
+    const cartPage = await screen.findByText(/loading/i);
+    expect(cartPage).toBeInTheDocument();
   });
 });

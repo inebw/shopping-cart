@@ -1,0 +1,9 @@
+.home {
+  width: 2.7rem;
+  transition: transform 0.2s ease-in-out 0.02s;
+  cursor: pointer;
+}
+
+.home:hover {
+  transform: translateY(-2px);
+}

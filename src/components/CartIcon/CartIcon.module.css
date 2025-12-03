@@ -1,0 +1,31 @@
+.cart {
+    height: 2.5rem;
+}
+
+.cartBox {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out 0.02s;
+}
+
+.cartBox:hover {
+    transform: translateY(-2px)
+}
+
+.cartValue {
+    position: absolute;
+    top: -7px;
+    left: 9px;
+    background-color: #98c1d9;
+    border-radius: 50%;
+    width: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text {
+    color: #403d39;
+    font-weight: bolder;
+    font-size: 1rem;
+}

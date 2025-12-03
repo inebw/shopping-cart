@@ -1,0 +1,44 @@
+.main {
+  padding: 10px;
+  max-width: 1200px;
+  display: grid;
+  gap: 15px;
+}
+
+.flex-display {
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  z-index: 1;
+  padding: 10px;
+  composes: flex-display;
+  min-width: 360px;
+  justify-content: space-between;
+  position: sticky;
+  top: 10px;
+  border-radius: 8px;
+  background-color: #faf9f9;
+  box-shadow: 0px 0px 1px #46494c, 2px 2px 2px #46494c;
+}
+
+.nav {
+  composes: flex-display;
+  gap: 10px;
+}
+
+.homeButton {
+  font-size: 1.2rem;
+  width: 2.7rem;
+  transition: transform 0.2s ease-in-out 0.02s;
+  cursor: pointer;
+}
+
+.homeButton:hover {
+  transform: translateY(-2px);
+}
+
+
+
+
