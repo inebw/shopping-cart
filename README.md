@@ -1,16 +1,38 @@
-# React + Vite
+# GetStuff.com — React E-Commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+GetStuff.com is a modern e-commerce web application built with **React** that focuses on clean component architecture, client-side routing, and persistent state management.
 
-Currently, two official plugins are available:
+## 🚀 Overview
+The application allows users to browse products, manage a shopping cart, and view the total cost of selected items. Cart data persists across page reloads using `localStorage`, providing a realistic shopping experience similar to real-world e-commerce platforms.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Key Features
+- Product listing with dynamic data fetching
+- Add and remove items from the cart
+- Persistent cart state using browser localStorage
+- Real-time cart item count and total price calculation
+- Client-side routing with nested routes
+- Loading and error state handling
 
-## React Compiler
+## 🛠 Tech Stack
+- **React**
+- **React Router**
+- **Custom Hooks**
+- **CSS Modules**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧪 Testing (Basic Coverage)
+- Component behavior tested using **React Testing Library**
+- User interactions such as add/remove cart actions verified
+- Route-based rendering tested using **React Router testing utilities**
+- Focus on testing user flows rather than implementation details
 
-## Expanding the ESLint configuration
+## 🧠 Concepts Demonstrated
+- Shared state management using React Router `Outlet` context
+- Custom hooks for data fetching and persistent state
+- Immutable state updates
+- Conditional rendering based on application state
+- Testable, component-driven UI design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Getting Started
+```bash
+npm install
+npm run dev
